@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Threat Analyzer</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+<div class="card">
+  <div class="header">
+    <div class="logo">T</div>
+    <div>
+      <h2>Threat Analyzer</h2>
+      <p>Dark Web + URL Risk Scanner</p>
+    </div>
+  </div>
+
+  <input id="urlInput" placeholder="Paste URL / .onion link">
+
+  <button id="currentBtn">Use Current Tab URL</button>
+
+  <div class="buttons">
+    <button id="jsonBtn" class="primary">Analyze JSON</button>
+    <button id="csvBtn" class="secondary">Download CSV</button>
+  </div>
+
+  <button id="dashboardBtn" class="dashboard">Open Dashboard</button>
+
+  <div id="loader" class="loader hidden"></div>
+
+  <div id="result" class="result hidden">
+    <h3 id="statusText">SAFE</h3>
+    <p id="detailsText">Waiting for scan...</p>
+  </div>
+
+  <p id="message"></p>
+</div>
+
+<script src="popup.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dark Web Threat Intelligence</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="bg-orb orb1"></div>
+<div class="bg-orb orb2"></div>
+<div class="bg-orb orb3"></div>
+
+<nav class="navbar">
+  <div class="brand">
+    <div class="brand-icon">T</div>
+    <div>
+      <h2>ThreatVision</h2>
+      <p>Dark Web + IoT Threat Intelligence</p>
+    </div>
+  </div>
+
+  <div class="nav-status">
+    <span class="pulse"></span>
+    Backend Active
+  </div>
+</nav>
+
+<main class="hero">
+  <section class="left-panel">
+    <div class="badge">AI Powered • TOR Enabled • IoT Alert</div>
+
+    <h1>Analyze Web & Onion Threats in Real Time</h1>
+
+    <p class="subtitle">
+      Paste any normal URL or .onion link. The system scans content,
+      classifies threat severity, triggers IoT alert, and generates CSV reports.
+    </p>
+
+    <div class="scanner-card">
+      <label>Target URL</label>
+      <input id="urlInput" placeholder="https://example.com or http://xxxxx.onion" />
+
+      <div class="action-grid">
+        <button id="analyzeBtn" class="primary-btn">Analyze Threat</button>
+        <button id="csvBtn" class="secondary-btn">Download CSV</button>
+        <button id="dashboardBtn" class="dashboard-btn">Open Dashboard</button>
+      </div>
+
+      <div id="loader" class="loader hidden">
+        <div class="scan-line"></div>
+        <p>Scanning target intelligence...</p>
+      </div>
+
+      <div id="message"></div>
+    </div>
+  </section>
+
+  <section class="right-panel">
+    <div id="resultCard" class="result-card idle">
+      <div class="risk-ring">
+        <span id="riskScore">--</span>
+      </div>
+
+      <h2 id="statusText">Waiting for Scan</h2>
+      <p id="detailsText">Submit a URL to begin threat classification.</p>
+
+      <div class="mini-stats">
+        <div>
+          <span>IoT</span>
+          <b id="iotText">Idle</b>
+        </div>
+        <div>
+          <span>Severity</span>
+          <b id="severityText">--</b>
+        </div>
+        <div>
+          <span>Report</span>
+          <b>CSV Ready</b>
+        </div>
+      </div>
+    </div>
+
+    <div class="flow-card">
+      <h3>Live System Flow</h3>
+      <div class="flow">
+        <span>Extension/Web UI</span>
+        <b>→</b>
+        <span>FastAPI</span>
+        <b>→</b>
+        <span>TOR Scraper</span>
+        <b>→</b>
+        <span>IoT Alert</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- 🔥 NEW SECTION (VERY IMPORTANT FOR REVIEW) -->
+<section class="product-mode">
+  <div class="product-card">
+    <div class="product-badge">Future Product Mode</div>
+
+    <h2>Cloud-Based Threat Alert Platform</h2>
+
+    <p>
+      This project currently runs locally for secure demonstration. In future,
+      the same system can be deployed as a public cloud platform where users
+      can scan URLs online and connect their own IoT alert device using a
+      unique Device ID and API Key.
+    </p>
+
+    <div class="architecture">
+      <div>Public Web App</div>
+      <span>→</span>
+      <div>Cloud Backend</div>
+      <span>→</span>
+      <div>Threat Engine</div>
+      <span>→</span>
+      <div>User IoT Device</div>
+      <span>→</span>
+      <div>Mobile Alert</div>
+    </div>
+
+    <div class="product-points">
+      <p>Users can scan suspicious URLs from anywhere.</p>
+      <p>IoT device gives real-time physical alerts.</p>
+      <p>Each device can connect using Device ID + API Key.</p>
+      <p>Useful for labs, cybersecurity teams, and monitoring.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  Defensive cyber threat intelligence research system
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

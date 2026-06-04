@@ -1,0 +1,28 @@
+new run method
+
+ 
+WiFi connected
+IP address shown
+
+backend run 
+
+cd C:\darkweb\darkweb-ti-url-analyzer-tor\backend
+venv\Scripts\activate
+uvicorn app:app --host 0.0.0.0 --port 5000 --reload
+
+you need to check it
+ 
+http://127.0.0.1:5000/health
+{"ok": true}
+
+you need to check is it working or  not for iot  
+
+http://127.0.0.1:5000/iot_test/safe
+http://127.0.0.1:5000/iot_test/warning
+http://127.0.0.1:5000/iot_test/danger
+
+for web app
+ 
+cd webapp
+python -m http.server 8080
+http://127.0.0.1:8080
